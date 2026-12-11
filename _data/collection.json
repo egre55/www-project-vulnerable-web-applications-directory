@@ -3087,6 +3087,33 @@
 		]
 	},
 	{
+		"url": "https://pwnedlabs.io",
+		"name": "Pwned Labs",
+		"collection": [
+			"online",
+			"platform"
+		],
+		"technology": [
+			"AWS",
+			"Azure",
+			"GCP",
+			"Kubernetes"
+		],
+		"references": [
+			{
+				"name": "live",
+				"url": "https://pwnedlabs.io"
+			}
+		],
+		"author": "Pwned Labs",
+		"description": "Hands-on cloud and AI offensive security platform with live AWS, Azure, GCP, Kubernetes and AI/LLM environments and chained attack paths, free labs, bootcamps and practical exams.",
+		"categories": [
+			"free-form",
+			"single-player",
+			"guided-lessons"
+		]
+	},
+	{
 		"url": "https://github.com/adeyosemanputra/pygoat",
 		"name": "PyGoat",
 		"collection": [
